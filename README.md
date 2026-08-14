@@ -27,7 +27,27 @@ Aplicativo mobile de receitas desenvolvido em Flutter com Firebase Authenticatio
 
 ## Como executar
 
-cd ReceitasApp; flutter pub get; flutterfire configure; flutter run
+```bash
+cd ReceitasApp
+flutter pub get
+flutterfire configure
+flutter run
+```
+
+## Estrutura do projeto
+
+```
+receitapp-flutter-firebase/
+└── ReceitasApp/
+    ├── lib/
+    │   ├── main.dart / app.dart
+    │   ├── screens/          # auth, receitas, listas, timer
+    │   ├── services/         # Firebase Auth e Firestore
+    │   ├── models/ controllers/ widgets/
+    │   └── core/
+    ├── android/
+    └── pubspec.yaml
+```
 
 ## Deploy / Demonstracao
 

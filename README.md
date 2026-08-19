@@ -1,38 +1,46 @@
 ﻿# ReceitApp
 
-> App Flutter de receitas culinarias com Firebase e timer de cozinha.
+App mobile de receitas culinárias com **Flutter**, **Firebase Auth** e **Cloud Firestore**: CRUD de receitas e listas, timer de cozinha, tema claro/escuro e navegação por abas.
 
-## Sobre o projeto
+## Sobre
 
-Aplicativo mobile de receitas desenvolvido em Flutter com Firebase Authentication e Cloud Firestore. Cada usuario gerencia receitas e listas personalizadas com CRUD completo, busca, validacao de formularios e timer de cozinha com alarme sonoro. Interface Material 3 com tema claro/escuro, imagens por URL e navegacao por abas.
+Cada usuário gerencia receitas e listas personalizadas com busca, validação de formulários, imagens por URL e timer com alarme sonoro. Interface **Material 3**.
 
-## Funcionalidades principais
+## Requisitos
 
-- Login, cadastro e logout com Firebase Auth
-- CRUD de receitas com ingredientes e etapas numeradas
-- CRUD de listas com receitas vinculadas
-- Timer de cozinha com alarme sonoro e vibracao
-- Tema claro/escuro e UI Material 3 responsiva
-- Busca, ordenacao e navegacao com GoRouter
-
-## Tecnologias utilizadas
-
-- Flutter
-- Dart
-- Firebase Auth
-- Cloud Firestore
-- Provider
-- GoRouter
-- Material 3
+- **Flutter SDK** 3.3+ (canal stable)
+- **Dart** 3.3+
+- **Android Studio** (SDK + emulador) ou dispositivo físico
+- Conta **Firebase** (Auth + Firestore)
+- **Node.js** (opcional, para Firebase CLI / FlutterFire CLI)
 
 ## Como executar
+
+Guia detalhado: [`ReceitasApp/COMO_RODAR.md`](ReceitasApp/COMO_RODAR.md)  
+Configuração Firebase: [`ReceitasApp/MANUAL_FIREBASE.md`](ReceitasApp/MANUAL_FIREBASE.md)
+
+Resumo:
 
 ```bash
 cd ReceitasApp
 flutter pub get
+dart pub global activate flutterfire_cli
 flutterfire configure
 flutter run
 ```
+
+Build APK:
+
+```bash
+cd ReceitasApp
+flutter build apk --release
+```
+
+## Linguagem e tecnologias
+
+- **Flutter / Dart**
+- **Firebase Authentication** e **Cloud Firestore**
+- **Provider** (estado), **GoRouter** (rotas), **Material 3**
 
 ## Estrutura do projeto
 
@@ -40,25 +48,30 @@ flutter run
 receitapp-flutter-firebase/
 └── ReceitasApp/
     ├── lib/
-    │   ├── main.dart / app.dart
+    │   ├── main.dart, app.dart
     │   ├── screens/          # auth, receitas, listas, timer
-    │   ├── services/         # Firebase Auth e Firestore
-    │   ├── models/ controllers/ widgets/
+    │   ├── services/         # Auth, Firestore
+    │   ├── models/, controllers/, widgets/
     │   └── core/
     ├── android/
-    └── pubspec.yaml
+    ├── pubspec.yaml
+    ├── COMO_RODAR.md
+    └── MANUAL_FIREBASE.md
 ```
 
-## Deploy / Demonstracao
+## Deploy / demonstração
 
-App mobile - build APK via flutter build apk.
+App mobile — distribua o APK gerado ou publique na Play Store após assinatura.
 
-## Repositorio
+## Limitações
 
-[github.com/thomasrangelbugs/receitapp-flutter-firebase](https://github.com/thomasrangelbugs/receitapp-flutter-firebase)
+- Exige projeto Firebase configurado (`google-services.json`, regras Firestore).
+- Dados e autenticação dependem da nuvem Google.
+
+## Repositório
+
+[thomasrangelbugs/receitapp-flutter-firebase](https://github.com/thomasrangelbugs/receitapp-flutter-firebase)
 
 ## Autor
 
-**Thomas Rangel Bugs**
-
-Desenvolvido para portfolio, estudo e pratica de desenvolvimento web/mobile.
+**Thomas Rangel Bugs** — [github.com/thomasrangelbugs](https://github.com/thomasrangelbugs)
